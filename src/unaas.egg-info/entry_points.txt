@@ -1,0 +1,4 @@
+[console_scripts]
+unaas = unaas.cli:main
+unaas-server = unaas.server:main
+unaas-worker = unaas.worker:main
