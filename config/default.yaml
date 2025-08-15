@@ -1,0 +1,68 @@
+# UNAAS Default Configuration
+# This file contains the default configuration for UNAAS
+
+database:
+  url: "sqlite:///./data/unaas.db"
+  echo: false
+  pool_size: 10
+  max_overflow: 20
+  pool_timeout: 30
+  pool_recycle: 3600
+
+redis:
+  url: "redis://localhost:6379/0"
+  max_connections: 100
+  socket_timeout: 30
+  socket_connect_timeout: 30
+  retry_on_timeout: true
+
+ai:
+  openai_api_key: ""
+  openai_api_base: "https://api.openai.com/v1"
+  anthropic_api_key: ""
+  default_model: "gpt-4-turbo-preview"
+  max_tokens: 4096
+  temperature: 0.7
+  timeout: 60
+
+agents:
+  workers_per_type: 2
+  max_concurrent_tasks: 10
+  task_timeout: 300
+  max_retries: 3
+  retry_delay: 1
+
+memory:
+  consolidation_interval: 3600
+  max_episodic_memories: 10000
+  semantic_search_threshold: 0.7
+  memory_cleanup_interval: 86400
+
+monitoring:
+  health_check_interval: 60
+  metrics_collection_interval: 30
+  alert_thresholds:
+    cpu: 80
+    memory: 85
+    disk: 90
+    error_rate: 5
+
+logging:
+  level: "INFO"
+  format: "structured"
+  file: "data/logs/unaas.log"
+  max_size: "100MB"
+  backup_count: 5
+
+security:
+  secret_key: ""
+  jwt_expiration: 3600
+  rate_limit_requests: 100
+  rate_limit_window: 60
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 4
+  timeout: 300
+  cors_origins: ["*"]

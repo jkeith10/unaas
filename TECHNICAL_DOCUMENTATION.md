@@ -2,7 +2,7 @@
 
 **Comprehensive Technical Guide to the Unbreakable Non-Amnesia Agent System**
 
-*Author: Manus AI*  
+*Author: Jared Keith*  
 *Version: 1.0*  
 *Date: December 2024*
 
